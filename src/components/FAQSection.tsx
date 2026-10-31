@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { Plus, Minus } from 'lucide-react'
 import { faqsData } from '../data/faqs'
 
@@ -66,26 +66,19 @@ export const FAQSection: React.FC = () => {
                   </div>
                 </button>
 
-                <AnimatePresence initial={false}>
-                  {isOpen && (
-                    <motion.div
-                      id={`faq-answer-${faq.id}`}
-                      role="region"
-                      aria-labelledby={`faq-question-${faq.id}`}
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3, ease: 'easeInOut' }}
-                      className="overflow-hidden"
-                    >
-                      <div className="pt-3 pl-8 md:pl-10 pr-4">
-                        <p className="text-[hsl(0_0%_70%)] text-sm leading-relaxed font-light">
-                          {faq.answer}
-                        </p>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                <div
+                  id={`faq-answer-${faq.id}`}
+                  role="region"
+                  aria-labelledby={`faq-question-${faq.id}`}
+                  hidden={!isOpen}
+                  className="overflow-hidden"
+                >
+                  <div className="pt-3 pl-8 md:pl-10 pr-4">
+                    <p className="text-[hsl(0_0%_70%)] text-sm leading-relaxed font-light">
+                      {faq.answer}
+                    </p>
+                  </div>
+                </div>
               </div>
             )
           })}

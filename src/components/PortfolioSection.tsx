@@ -75,7 +75,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
                 <div className="lg:col-span-7 h-72 sm:h-96 md:h-[440px] relative overflow-hidden bg-black/60 flex items-center justify-center p-6 border-b lg:border-b-0 lg:border-r border-white/10">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={project.image}
                     alt={project.name}
                     className="max-h-full max-w-full object-contain filter contrast-125 group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -87,8 +87,8 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
 
                   {/* Logo overlay badge */}
                   <div className="absolute top-5 left-5 flex items-center gap-2 bg-black/85 backdrop-blur-md border border-white/15 px-3.5 py-1.5 rounded-full">
-                    <img
-                      src="/assets/images/good-vibes-logo.png"
+                    <img loading="lazy" decoding="async"
+                      src="/assets/images/good-vibes-logo.webp"
                       alt="Good Vibes Cafe Logo"
                       className="w-4 h-4 object-contain rounded-full"
                       onError={(e) => {
@@ -154,7 +154,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
             >
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
                 <div className="lg:col-span-7 h-72 sm:h-96 md:h-[440px] relative overflow-hidden bg-black/60 flex items-center justify-center p-6 border-b lg:border-b-0 lg:border-r border-white/10 order-1 lg:order-2">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={project.image}
                     alt={project.name}
                     className="max-h-full max-w-full object-contain filter contrast-125 group-hover:scale-105 transition-transform duration-700 ease-out"

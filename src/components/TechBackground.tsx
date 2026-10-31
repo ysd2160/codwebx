@@ -12,6 +12,12 @@ export const TechBackground: React.FC<TechBackgroundProps> = ({
   const [hasError, setHasError] = useState(false)
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false)
   const [isMobile, setIsMobile] = useState(false)
+  const [ready, setReady] = useState(false)
+
+  useEffect(() => {
+    const t = window.setTimeout(() => setReady(true), 3000)
+    return () => window.clearTimeout(t)
+  }, [])
 
   useEffect(() => {
     // Check reduced motion
@@ -35,7 +41,7 @@ export const TechBackground: React.FC<TechBackgroundProps> = ({
   }, [])
 
   // If mobile or reduced-motion or error, use the high-performance geometric technology canvas
-  const shouldUseFallback = prefersReducedMotion || isMobile || hasError
+  const shouldUseFallback = prefersReducedMotion || isMobile || hasError || !ready
 
   return (
     <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none select-none z-0">

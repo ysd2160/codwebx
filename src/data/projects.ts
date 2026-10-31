@@ -25,7 +25,7 @@ export const projectsData: Project[] = [
       'Active in production daily service in Ahmedabad, facilitating fast cashier orders, thermal receipt printing, and real-time sales visibility.',
     type: 'client_delivery',
     badge: 'Delivered Client Project',
-    image: '/assets/images/modern-cafe-menu1.png',
+    image: '/assets/images/modern-cafe-menu1.webp',
     aspectRatio: 'wide',
     features: [
       'Bluetooth thermal receipt printing (58mm)',
@@ -61,7 +61,7 @@ export const projectsData: Project[] = [
       'Under active development with working core cashier terminal, inventory management, barcode scanning, custom receipt printing, and sales reporting.',
     type: 'internal_product',
     badge: 'Proprietary Product · In Active Development',
-    image: '/assets/images/codewebx-full.png',
+    image: '/assets/images/codewebx-full.webp',
     aspectRatio: 'tall',
     features: [
       'Centralized product & multi-category inventory control',

@@ -81,7 +81,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
 
           {/* Project Image */}
           <div className="relative w-full h-64 md:h-96 rounded-2xl overflow-hidden border border-white/10 mb-8 bg-black/60 flex items-center justify-center p-4">
-            <img
+            <img loading="lazy" decoding="async"
               src={project.image}
               alt={project.name}
               className="max-h-full max-w-full object-contain filter contrast-125"

@@ -75,8 +75,8 @@ export const RealProofSection: React.FC<RealProofSectionProps> = ({
 
               {/* Cafe visual / logo */}
               <div className="h-48 sm:h-56 rounded-2xl bg-black/60 overflow-hidden relative mb-6 border border-white/10 flex items-center justify-center p-6">
-                <img
-                  src="/assets/images/good-vibes-logo.png"
+                <img loading="lazy" decoding="async"
+                  src="/assets/images/good-vibes-logo.webp"
                   alt="Good Vibes Cafe"
                   className="max-h-full max-w-full object-contain filter contrast-125"
                   onError={(e) => {
@@ -154,8 +154,8 @@ export const RealProofSection: React.FC<RealProofSectionProps> = ({
 
               {/* Product preview */}
               <div className="h-48 sm:h-56 rounded-2xl bg-black/60 overflow-hidden relative mb-6 border border-white/10 flex items-center justify-center p-6">
-                <img
-                  src="/assets/images/codewebx-full.png"
+                <img loading="lazy" decoding="async"
+                  src="/assets/images/codewebx-full.webp"
                   alt="CodWebX POS"
                   className="max-h-full max-w-full object-contain filter contrast-125"
                   onError={(e) => {

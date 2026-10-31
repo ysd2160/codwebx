@@ -127,8 +127,8 @@ export const PosProductSection: React.FC<PosProductSectionProps> = ({
 
               {/* Product Visual */}
               <div className="relative rounded-2xl overflow-hidden border border-white/10 bg-black/60 aspect-video mb-6 flex items-center justify-center p-4 group">
-                <img
-                  src="/assets/images/codewebx-full.png"
+                <img loading="lazy" decoding="async"
+                  src="/assets/images/codewebx-full.webp"
                   alt="CodWebX POS Application Interface Preview"
                   className="max-h-full max-w-full object-contain filter contrast-125 group-hover:scale-105 transition-transform duration-500"
                   onError={(e) => {

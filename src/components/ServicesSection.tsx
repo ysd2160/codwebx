@@ -565,8 +565,8 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
               {/* Right Column: Layered POS Preview */}
               <div className="lg:col-span-6">
                 <div className="relative rounded-2xl overflow-hidden border border-white/10 bg-black/80 aspect-video flex items-center justify-center p-4 group">
-                  <img
-                    src="/assets/images/codewebx-full.png"
+                  <img loading="lazy" decoding="async"
+                    src="/assets/images/codewebx-full.webp"
                     alt="CodWebX POS In-House Product Interface"
                     className="max-h-full max-w-full object-contain filter contrast-125 group-hover:scale-105 transition-transform duration-700 ease-out"
                     onError={(e) => {

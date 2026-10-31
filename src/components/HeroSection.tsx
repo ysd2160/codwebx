@@ -35,7 +35,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         >
           <Code2 className="w-3.5 h-3.5 text-[hsl(119_99%_46%)]" />
           <span className="font-semibold tracking-wider">
-            CODEWEBX / DIGITAL ENGINEERING STUDIO
+            CODWEBX / IT COMPANY IN AHMEDABAD
           </span>
         </motion.div>
 
@@ -59,7 +59,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           transition={{ duration: 0.7, delay: 0.2 }}
           className="text-xl sm:text-2xl lg:text-3xl font-medium text-white/90 tracking-tight mb-4"
         >
-          Websites. Applications. Custom Software. POS.
+          Website, App & Custom Software Development Company in Ahmedabad
         </motion.h2>
 
         {/* Description */}
