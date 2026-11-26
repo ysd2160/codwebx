@@ -2,12 +2,10 @@ import React from 'react'
 import { ArrowUpRight, Phone, Mail, MessageSquare } from 'lucide-react'
 
 interface FooterProps {
-  onOpenLegal: (type: 'privacy' | 'terms') => void
   onSelectService?: (serviceName: string) => void
 }
 
 export const Footer: React.FC<FooterProps> = ({
-  onOpenLegal,
   onSelectService,
 }) => {
   const currentYear = new Date().getFullYear()
@@ -148,18 +146,8 @@ export const Footer: React.FC<FooterProps> = ({
           <p>© {currentYear} CodWebX. All rights reserved.</p>
 
           <div className="flex items-center gap-6">
-            <button
-              onClick={() => onOpenLegal('privacy')}
-              className="hover:text-white transition-colors cursor-pointer"
-            >
-              Privacy Policy
-            </button>
-            <button
-              onClick={() => onOpenLegal('terms')}
-              className="hover:text-white transition-colors cursor-pointer"
-            >
-              Terms of Service
-            </button>
+            <a href="/privacy-policy/" className="hover:text-white transition-colors cursor-pointer">Privacy Policy</a>
+            <a href="/terms/" className="hover:text-white transition-colors cursor-pointer">Terms of Service</a>
           </div>
         </div>
       </div>

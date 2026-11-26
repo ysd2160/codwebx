@@ -15,15 +15,10 @@ import { FAQSection } from './components/FAQSection'
 import { ContactSection } from './components/ContactSection'
 import { FinalCTAStrip } from './components/FinalCTAStrip'
 import { Footer } from './components/Footer'
-import { LegalModal } from './components/LegalModal'
 
 export default function App(): React.JSX.Element {
   const [selectedService, setSelectedService] = useState<string | undefined>()
   const [selectedModel, setSelectedModel] = useState<string | undefined>()
-  const [legalModalType, setLegalModalType] = useState<
-    'privacy' | 'terms' | null
-  >(null)
-
   const handleSelectService = (serviceName: string) => {
     setSelectedService(serviceName)
   }
@@ -111,15 +106,9 @@ export default function App(): React.JSX.Element {
 
       {/* 15. Global Editorial Footer */}
       <Footer
-        onOpenLegal={(type) => setLegalModalType(type)}
         onSelectService={handleSelectService}
       />
 
-      {/* Accessible Legal Modals */}
-      <LegalModal
-        type={legalModalType}
-        onClose={() => setLegalModalType(null)}
-      />
     </div>
   )
 }
