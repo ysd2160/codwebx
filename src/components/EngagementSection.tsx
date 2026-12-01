@@ -1,5 +1,4 @@
 import React from 'react'
-import { motion } from 'framer-motion'
 import { ArrowUpRight, Check } from 'lucide-react'
 import { engagementModels } from '../data/engagement'
 
@@ -21,23 +20,16 @@ export const EngagementSection: React.FC<EngagementSectionProps> = ({
   }
 
   return (
-    <section className="relative w-full bg-black py-28 md:py-36 px-5 sm:px-8 lg:px-14 border-t border-white/10">
+    <section className="relative w-full bg-black py-24 md:py-32 px-5 sm:px-8 lg:px-14 border-t border-white/10">
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
-        <div className="max-w-3xl mb-16 md:mb-24">
-          <div className="flex items-center gap-3 text-xs font-mono tracking-widest text-[hsl(119_99%_46%)] uppercase mb-6">
-            <span className="w-2 h-2 rounded-full bg-[hsl(119_99%_46%)] glow-green" />
-            <span>ENGAGEMENT MODELS</span>
-          </div>
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-            className="text-section-title font-extrabold tracking-tight text-white leading-tight mb-4"
+        <div className="max-w-3xl mb-14 md:mb-16">
+          <p className="text-sm text-[hsl(119_99%_46%)] mb-4">Engagement models</p>
+          <h2
+            className="text-section-title font-semibold tracking-tight text-white leading-tight mb-4"
           >
             The right way to work together.
-          </motion.h2>
+          </h2>
           <p className="text-[hsl(0_0%_65%)] text-sm md:text-base font-light leading-relaxed">
             Flexible collaboration structures tailored to your project stage,
             team requirements, and operational pace.
@@ -47,13 +39,9 @@ export const EngagementSection: React.FC<EngagementSectionProps> = ({
         {/* 3 Models Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {engagementModels.map((model, index) => (
-            <motion.div
+            <div
               key={model.id}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.08 }}
-              className="border border-white/10 hover:border-[hsl(119_99%_46%/0.3)] rounded-3xl p-8 bg-[hsl(0_0%_10%)] transition-all flex flex-col justify-between"
+              className="border border-white/10 hover:border-[hsl(119_99%_46%/0.3)] rounded-2xl p-8 bg-[hsl(0_0%_10%)] transition-all flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-center justify-between mb-6">
@@ -97,7 +85,7 @@ export const EngagementSection: React.FC<EngagementSectionProps> = ({
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </button>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 

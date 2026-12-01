@@ -44,7 +44,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ type, onClose }) => {
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 20 }}
           transition={{ duration: 0.3 }}
-          className="relative z-10 w-full max-w-3xl max-h-[85vh] overflow-y-auto bg-neutral-950 border border-white/10 rounded-3xl p-6 md:p-10 text-white shadow-2xl"
+          className="relative z-10 w-full max-w-3xl max-h-[85vh] overflow-y-auto bg-neutral-950 border border-white/10 rounded-2xl p-6 md:p-10 text-white shadow-2xl"
         >
           <div className="flex items-center justify-between border-b border-white/10 pb-6 mb-6">
             <h2 className="text-2xl font-medium tracking-tight">

@@ -3,12 +3,12 @@ import { Navbar } from './components/Navbar'
 import { HeroSection } from './components/HeroSection'
 import { IntroSection } from './components/IntroSection'
 import { ServicesSection } from './components/ServicesSection'
-import { PosProductSection } from './components/PosProductSection'
 import { PortfolioSection } from './components/PortfolioSection'
+import { DemosSection } from './components/DemosSection'
+import { PricingSection } from './components/PricingSection'
 import { BenefitsSection } from './components/BenefitsSection'
 import { TechStackSection } from './components/TechStackSection'
 import { ProcessSection } from './components/ProcessSection'
-import { RealProofSection } from './components/RealProofSection'
 import { AboutSection } from './components/AboutSection'
 import { EngagementSection } from './components/EngagementSection'
 import { FAQSection } from './components/FAQSection'
@@ -46,65 +46,62 @@ export default function App(): React.JSX.Element {
 
   return (
     <div className="min-h-screen bg-[hsl(0_0%_7%)] text-white selection:bg-[hsl(119_99%_46%)] selection:text-black font-sora">
+      <a href="#main" className="skip-link">Skip to main content</a>
       {/* Floating Pill-shaped Navigation */}
       <Navbar onOpenContact={() => handleScrollToContact()} />
 
       {/* Main Content Sections */}
-      <main>
-        {/* 01. Homepage Hero with 3D/Tech Spline & Fluid Clamp Typography */}
+      <main id="main">
+        {/* Hero */}
         <HeroSection
           onExploreWork={handleScrollToWork}
           onStartProject={() => handleScrollToContact()}
         />
 
-        {/* 02. Introductory Philosophy Statement */}
+        {/* Introductory Philosophy Statement */}
         <IntroSection />
 
-        {/* 03. Services: What We Build */}
+        {/* Services: What We Build */}
         <ServicesSection onSelectService={handleSelectService} />
 
-        {/* 04. Dedicated POS Product Showcase (Anchor #pos & #products) */}
-        <PosProductSection
-          onDiscussPos={() =>
-            handleScrollToContact('inquiry regarding CodWebX POS product')
-          }
-        />
-
-        {/* 05. Featured Work & Selected Projects */}
+        {/* Featured Work & Selected Projects */}
         <PortfolioSection onStartProject={handleScrollToContact} />
 
-        {/* 06. Why CodWebX / 4 Principles */}
+        {/* Live demos (managed from /admin) */}
+        <DemosSection />
+
+        {/* Why CodWebX / 4 Principles */}
         <BenefitsSection />
 
-        {/* 07. Technology Stack */}
+        {/* Technology Stack */}
         <TechStackSection />
 
-        {/* 08. 5-Stage Delivery Process */}
+        {/* 5-Stage Delivery Process */}
         <ProcessSection />
 
-        {/* 09. Verified Social Proof & Real Business Deliveries */}
-        <RealProofSection onStartProject={handleScrollToContact} />
-
-        {/* 10. About Us / Ahmedabad Studio Ethos */}
+        {/* About Us / Ahmedabad Studio Ethos */}
         <AboutSection />
 
-        {/* 11. Engagement Models */}
+        {/* Engagement Models */}
         <EngagementSection onSelectModel={handleSelectModel} />
 
-        {/* 12. Frequently Asked Questions */}
+        {/* Pricing: shows "Talk to team" until prices are switched on in /admin */}
+        <PricingSection />
+
+        {/* Frequently Asked Questions */}
         <FAQSection />
 
-        {/* 13. Project Enquiry & Contact Section */}
+        {/* Project Enquiry & Contact Section */}
         <ContactSection
           initialService={selectedService}
           initialModel={selectedModel}
         />
 
-        {/* 14. Final Typographic Statement */}
+        {/* Final Typographic Statement */}
         <FinalCTAStrip onStartConversation={() => handleScrollToContact()} />
       </main>
 
-      {/* 15. Global Editorial Footer */}
+      {/* Global Editorial Footer */}
       <Footer
         onSelectService={handleSelectService}
       />
