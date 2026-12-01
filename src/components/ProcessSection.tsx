@@ -1,5 +1,4 @@
 import React from 'react'
-import { motion } from 'framer-motion'
 import { processStages } from '../data/process'
 import { CheckCircle2 } from 'lucide-react'
 
@@ -7,36 +6,25 @@ export const ProcessSection: React.FC = () => {
   return (
     <section
       id="process"
-      className="relative w-full bg-black py-28 md:py-36 px-5 sm:px-8 lg:px-14 border-t border-white/10"
+      className="relative w-full bg-black py-24 md:py-32 px-5 sm:px-8 lg:px-14 border-t border-white/10"
     >
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 md:mb-24">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 md:mb-16">
           <div>
-            <div className="flex items-center gap-3 text-xs font-mono tracking-widest text-[hsl(119_99%_46%)] uppercase mb-6">
-              <span className="w-2 h-2 rounded-full bg-[hsl(119_99%_46%)] glow-green" />
-              <span>DELIVERY PROCESS</span>
-            </div>
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.7 }}
-              className="text-section-title font-extrabold tracking-tight text-white leading-tight"
+            <p className="text-sm text-[hsl(119_99%_46%)] mb-4">Delivery process</p>
+            <h2
+              className="text-section-title font-semibold tracking-tight text-white leading-tight"
             >
               From first conversation to launch.
-            </motion.h2>
+            </h2>
           </div>
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7, delay: 0.1 }}
+          <p
             className="text-[hsl(0_0%_65%)] text-sm md:text-base max-w-md font-light leading-relaxed"
           >
             A transparent, milestone-driven delivery process ensuring clarity,
             reliable technical execution, and zero surprises along the way.
-          </motion.p>
+          </p>
         </div>
 
         {/* Timeline Sequence */}
@@ -48,18 +36,14 @@ export const ProcessSection: React.FC = () => {
             {processStages.map((stage, idx) => {
               const isEven = idx % 2 === 0
               return (
-                <motion.div
+                <div
                   key={stage.step}
-                  initial={{ opacity: 0, y: 25 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: idx * 0.08 }}
                   className={`flex flex-col lg:flex-row items-stretch gap-6 ${
                     isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'
                   }`}
                 >
                   {/* Card Content */}
-                  <div className="w-full lg:w-[calc(50%-2rem)] border border-white/10 hover:border-[hsl(119_99%_46%/0.3)] rounded-3xl p-7 sm:p-9 bg-[hsl(0_0%_10%)] transition-all">
+                  <div className="w-full lg:w-[calc(50%-2rem)] border border-white/10 hover:border-[hsl(119_99%_46%/0.3)] rounded-2xl p-7 sm:p-9 bg-[hsl(0_0%_10%)] transition-all">
                     <div className="flex items-center justify-between mb-4">
                       <span className="text-xs font-mono text-[hsl(119_99%_46%)] bg-[hsl(119_99%_46%/0.08)] border border-[hsl(119_99%_46%/0.25)] px-3 py-1 rounded-full">
                         Stage {stage.step}
@@ -99,12 +83,12 @@ export const ProcessSection: React.FC = () => {
 
                   {/* Center Node on desktop */}
                   <div className="hidden lg:flex items-center justify-center w-16 relative">
-                    <div className="w-4 h-4 rounded-full bg-[hsl(119_99%_46%)] border-4 border-black z-10 glow-green" />
+                    <div className="w-4 h-4 rounded-full bg-[hsl(119_99%_46%)] border-4 border-black z-10" />
                   </div>
 
                   {/* Empty Spacer column to balance grid */}
                   <div className="hidden lg:block w-[calc(50%-2rem)]" />
-                </motion.div>
+                </div>
               )
             })}
           </div>

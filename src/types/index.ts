@@ -5,11 +5,9 @@ export interface Service {
   heading: string
   description: string
   capabilities: string[]
+  tech: string[]
   ctaText: string
   ctaHref: string
-  visualType: 'web_mockup' | 'app_mockup' | 'software_architecture' | 'pos_showcase'
-  tag?: string
-  isProduct?: boolean
 }
 
 export interface Project {
@@ -23,7 +21,7 @@ export interface Project {
   solution: string
   techStack: string[]
   outcome: string
-  type: 'client_delivery' | 'internal_product'
+  type: 'client_delivery'
   badge: string
   image: string
   aspectRatio?: 'wide' | 'tall' | 'square'

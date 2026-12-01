@@ -1,5 +1,4 @@
 import React, { useState } from 'react'
-import { motion } from 'framer-motion'
 import { Plus, Minus } from 'lucide-react'
 import { faqsData } from '../data/faqs'
 
@@ -11,26 +10,19 @@ export const FAQSection: React.FC = () => {
   }
 
   return (
-    <section className="relative w-full bg-[hsl(0_0%_7%)] py-28 md:py-36 px-5 sm:px-8 lg:px-14 border-t border-white/10">
+    <section className="relative w-full bg-[hsl(0_0%_7%)] py-24 md:py-32 px-5 sm:px-8 lg:px-14 border-t border-white/10">
       <div className="max-w-4xl mx-auto">
         {/* Section Header */}
-        <div className="text-center mb-16 md:mb-24">
-          <div className="inline-flex items-center gap-3 text-xs font-mono tracking-widest text-[hsl(119_99%_46%)] uppercase mb-6">
-            <span className="w-2 h-2 rounded-full bg-[hsl(119_99%_46%)] glow-green" />
-            <span>FREQUENTLY ASKED QUESTIONS</span>
-          </div>
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-            className="text-section-title font-extrabold tracking-tight text-white leading-tight mb-4"
+        <div className="text-center mb-14 md:mb-16">
+          <p className="text-sm text-[hsl(119_99%_46%)] mb-4">Frequently asked questions</p>
+          <h2
+            className="text-section-title font-semibold tracking-tight text-white leading-tight mb-4"
           >
             Clear answers to common questions.
-          </motion.h2>
+          </h2>
           <p className="text-[hsl(0_0%_65%)] text-sm md:text-base font-light max-w-lg mx-auto">
-            Everything you need to know about our technical delivery process, POS
-            solutions, and how we work with clients.
+            Everything you need to know about our delivery process and how we work
+            with clients.
           </p>
         </div>
 

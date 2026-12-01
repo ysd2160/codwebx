@@ -2,6 +2,7 @@ import React, { useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, ArrowUpRight, CheckCircle2, Layers } from 'lucide-react'
 import { Project } from '../types'
+import { TechBadge } from './TechIcon'
 
 interface CaseStudyModalProps {
   project: Project | null
@@ -48,7 +49,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 20 }}
           transition={{ duration: 0.3 }}
-          className="relative z-10 w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-[hsl(0_0%_10%)] border border-white/15 rounded-3xl p-6 sm:p-10 shadow-2xl text-white"
+          className="relative z-10 w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-[hsl(0_0%_10%)] border border-white/15 rounded-2xl p-6 sm:p-10 shadow-2xl text-white"
         >
           {/* Header Row */}
           <div className="flex items-center justify-between border-b border-white/10 pb-6 mb-8">
@@ -75,7 +76,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           </div>
 
           {/* Title */}
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-6">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-semibold tracking-tight mb-6">
             {project.name}
           </h2>
 
@@ -96,7 +97,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
             {/* Challenge */}
             <div className="border border-white/10 bg-black/40 p-6 rounded-2xl">
-              <h3 className="text-xs font-mono tracking-widest text-[hsl(119_99%_46%)] uppercase mb-3">
+              <h3 className="text-sm font-medium text-[hsl(119_99%_46%)] mb-3">
                 The Business Challenge
               </h3>
               <p className="text-[hsl(0_0%_75%)] text-sm leading-relaxed font-light">
@@ -106,7 +107,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
 
             {/* Solution */}
             <div className="border border-white/10 bg-black/40 p-6 rounded-2xl">
-              <h3 className="text-xs font-mono tracking-widest text-[hsl(119_99%_46%)] uppercase mb-3">
+              <h3 className="text-sm font-medium text-[hsl(119_99%_46%)] mb-3">
                 Engineering Solution
               </h3>
               <p className="text-[hsl(0_0%_75%)] text-sm leading-relaxed font-light">
@@ -118,7 +119,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           {/* Key Implemented Capabilities */}
           {project.features && project.features.length > 0 && (
             <div className="border border-white/10 bg-black/40 p-6 rounded-2xl mb-8">
-              <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-[hsl(119_99%_46%)] uppercase mb-4">
+              <div className="flex items-center gap-2 text-sm font-medium text-[hsl(119_99%_46%)] mb-4">
                 <Layers className="w-4 h-4 text-[hsl(119_99%_46%)]" />
                 <span>Verified System Features</span>
               </div>
@@ -139,7 +140,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
           {/* Outcome & Tech Stack */}
           <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
-              <div className="flex items-center gap-2 text-xs font-mono tracking-widest text-[hsl(119_99%_46%)] uppercase mb-2">
+              <div className="flex items-center gap-2 text-sm font-medium text-[hsl(119_99%_46%)] mb-2">
                 <CheckCircle2 className="w-4 h-4 text-[hsl(119_99%_46%)]" />
                 <span>Production Outcome</span>
               </div>
@@ -150,12 +151,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
 
             <div className="flex flex-wrap gap-2">
               {project.techStack.map((tech) => (
-                <span
-                  key={tech}
-                  className="text-xs text-[hsl(0_0%_80%)] bg-white/5 border border-white/10 px-3 py-1 rounded-full font-mono"
-                >
-                  {tech}
-                </span>
+                <TechBadge key={tech} name={tech} />
               ))}
             </div>
           </div>
@@ -168,7 +164,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({
                 onStartSimilarProject(project.name)
               }}
               type="button"
-              className="flex items-center gap-2 bg-[hsl(119_99%_46%)] text-[hsl(0_0%_4%)] text-sm font-semibold px-6 py-3 rounded-full hover:bg-[hsl(119_99%_52%)] glow-green transition-all cursor-pointer"
+              className="flex items-center gap-2 bg-[hsl(119_99%_46%)] text-[hsl(0_0%_4%)] text-sm font-semibold px-6 py-3 rounded-full hover:bg-[hsl(119_99%_52%)] transition-all cursor-pointer"
             >
               <span>{project.ctaText || 'Discuss a Similar Project'}</span>
               <ArrowUpRight className="w-4 h-4 stroke-[2.2]" />

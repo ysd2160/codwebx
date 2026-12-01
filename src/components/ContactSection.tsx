@@ -54,9 +54,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
   useEffect(() => {
     if (initialService) {
       const normalized = initialService.toLowerCase()
-      if (normalized.includes('pos')) {
-        setFormData((prev) => ({ ...prev, serviceRequired: 'CodWebX POS (Our Product)' }))
-      } else if (normalized.includes('custom') || normalized.includes('soft')) {
+      if (normalized.includes('custom') || normalized.includes('soft') || normalized.includes('pos')) {
         setFormData((prev) => ({ ...prev, serviceRequired: 'Custom Software Development' }))
       } else if (normalized.includes('app')) {
         setFormData((prev) => ({ ...prev, serviceRequired: 'Application Development' }))
@@ -153,23 +151,20 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
   return (
     <section
       id="contact"
-      className="relative w-full bg-black py-28 md:py-36 px-5 sm:px-8 lg:px-14 border-t border-white/10"
+      className="relative w-full bg-black py-24 md:py-32 px-5 sm:px-8 lg:px-14 border-t border-white/10"
     >
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
           {/* Left Column: Direct Info & Channels */}
           <div className="lg:col-span-5 flex flex-col justify-between">
             <div>
-              <div className="flex items-center gap-3 text-xs font-mono tracking-widest text-[hsl(119_99%_46%)] uppercase mb-6">
-                <span className="w-2 h-2 rounded-full bg-[hsl(119_99%_46%)] glow-green" />
-                <span>HAVE SOMETHING IN MIND?</span>
-              </div>
+              <p className="text-sm text-[hsl(119_99%_46%)] mb-4">Have something in mind?</p>
               <motion.h2
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.7 }}
-                className="text-section-title font-extrabold tracking-tight text-white leading-tight mb-6"
+                className="text-section-title font-semibold tracking-tight text-white leading-tight mb-6"
               >
                 Let&apos;s build something <br />
                 <span className="text-[hsl(119_99%_46%)]">that matters.</span>
@@ -255,7 +250,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
 
           {/* Right Column: Project Enquiry Form */}
           <div className="lg:col-span-7">
-            <div className="border border-white/10 rounded-3xl p-6 sm:p-10 bg-[hsl(0_0%_10%)] shadow-2xl">
+            <div className="border border-white/10 rounded-2xl p-6 sm:p-10 bg-[hsl(0_0%_10%)] shadow-2xl">
               <AnimatePresence mode="wait">
                 {isSubmitted ? (
                   <motion.div
@@ -416,10 +411,9 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                           }
                           className="w-full bg-black border border-white/10 focus:border-[hsl(119_99%_46%)] rounded-xl px-4 py-3 text-sm text-white outline-none transition-colors cursor-pointer"
                         >
-                          <option value="Website Development">Website Development (Service)</option>
-                          <option value="Application Development">Application Development (Service)</option>
-                          <option value="Custom Software Development">Custom Software Development (Service)</option>
-                          <option value="CodWebX POS (Our Product)">CodWebX POS (Our Own Product)</option>
+                          <option value="Website Development">Website Development</option>
+                          <option value="Application Development">Application Development</option>
+                          <option value="Custom Software Development">Custom Software Development</option>
                           <option value="Other Project">Other / Custom Engineering</option>
                         </select>
                       </div>
@@ -431,7 +425,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         htmlFor="estimatedBudget"
                         className="block text-xs font-mono text-[hsl(0_0%_70%)] uppercase tracking-wider mb-2"
                       >
-                        Project Budget (Estimated)
+                        Budget
                       </label>
                       <select
                         id="estimatedBudget"
@@ -445,9 +439,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                         className="w-full bg-black border border-white/10 focus:border-[hsl(119_99%_46%)] rounded-xl px-4 py-3 text-sm text-white outline-none transition-colors cursor-pointer"
                       >
                         <option value="To be discussed">To be discussed</option>
-                        <option value="Under $2,000 / ₹1,50,000">Under $2,000 / ₹1,50,000</option>
-                        <option value="$2,000 – $5,000 / ₹1,50,000 – ₹4,00,000">$2,000 – $5,000 / ₹1,50,000 – ₹4,00,000</option>
-                        <option value="$5,000+ / ₹4,00,000+">$5,000+ / ₹4,00,000+</option>
+                        <option value="Talk to team first">Talk to team first</option>
                       </select>
                     </div>
 
@@ -487,7 +479,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full flex items-center justify-center gap-2 bg-[hsl(119_99%_46%)] text-black text-sm sm:text-base font-semibold py-4 px-8 rounded-full hover:bg-[hsl(119_99%_52%)] glow-green transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                      className="w-full flex items-center justify-center gap-2 bg-[hsl(119_99%_46%)] text-black text-sm sm:text-base font-semibold py-4 px-8 rounded-full hover:bg-[hsl(119_99%_52%)] transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                       {isSubmitting ? (
                         <>

@@ -5,7 +5,7 @@ export const faqsData: FAQ[] = [
     id: 'faq-1',
     question: 'what services does codwebx provide?',
     answer:
-      'codwebx designs and develops business websites, interactive web applications, mobile apps, custom business software, pos systems, saas platforms, ui/ux interfaces, and ai/api integrations.',
+      'codwebx designs and develops business websites, interactive web applications, mobile apps, custom business software, billing and inventory systems, saas platforms, ui/ux interfaces, and ai/api integrations.',
   },
   {
     id: 'faq-2',
@@ -17,7 +17,7 @@ export const faqsData: FAQ[] = [
     id: 'faq-3',
     question: 'how long does development take?',
     answer:
-      'timelines depend on project requirements and agreed scope. a focused business website can be delivered in 1 to 3 weeks, whereas custom web applications, pos systems, or mobile apps typically require 4 to 12 weeks following discovery.',
+      'timelines depend on project requirements and agreed scope. a focused business website can be delivered in 1 to 3 weeks, whereas custom web applications, billing and inventory systems, or mobile apps typically require 4 to 12 weeks following discovery.',
   },
   {
     id: 'faq-4',
@@ -27,9 +27,9 @@ export const faqsData: FAQ[] = [
   },
   {
     id: 'faq-5',
-    question: 'do you develop pos software for cafes and restaurants?',
+    question: 'have you built billing or inventory software for a business?',
     answer:
-      'yes, restaurant and retail technology is a core capability. we developed and delivered the cafe billing and pos system for good vibes cafe (featuring bluetooth thermal printing and split payments) and are building our own proprietary codwebx pos product.',
+      'yes. we built the website and a pos solution for good vibes cafe in ahmedabad. it handles billing with bluetooth thermal receipt printing, split payments, and inventory management, and the cafe uses it in daily service.',
   },
   {
     id: 'faq-6',

@@ -32,7 +32,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
   const navLinks = [
     { label: 'Services', href: '#services' },
     { label: 'Work', href: '#work' },
-    { label: 'POS', href: '#pos' },
+    { label: 'Demos', href: '#demos' },
     { label: 'About', href: '#about' },
     { label: 'Contact', href: '#contact' },
   ]
@@ -79,11 +79,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
           className="flex items-center gap-2 group cursor-pointer focus:outline-none"
           aria-label="CodWebX Home"
         >
-          <div className="flex items-center tracking-tight font-extrabold text-xl sm:text-2xl">
+          <div className="flex items-center tracking-tight font-semibold text-xl sm:text-2xl">
             <span className="text-white group-hover:text-white/90 transition-colors">
               Cod
             </span>
-            <span className="text-[hsl(119_99%_46%)] text-glow-green group-hover:scale-105 transition-transform">
+            <span className="text-[hsl(119_99%_46%)] group-hover:scale-105 transition-transform">
               WebX
             </span>
             <span className="w-1.5 h-1.5 rounded-full bg-[hsl(119_99%_46%)] ml-1 shadow-[0_0_8px_hsl(119_99%_46%)]" />
@@ -118,7 +118,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
           <button
             onClick={handleCtaClick}
             type="button"
-            className="flex items-center gap-1.5 bg-[hsl(119_99%_46%)] text-[hsl(0_0%_4%)] text-xs sm:text-sm font-semibold rounded-full px-5 py-2.5 sm:px-6 sm:py-3 hover:bg-[hsl(119_99%_52%)] glow-green-sm hover:glow-green transition-all cursor-pointer"
+            className="flex items-center gap-1.5 bg-[hsl(119_99%_46%)] text-[hsl(0_0%_4%)] text-xs sm:text-sm font-semibold rounded-full px-5 py-2.5 sm:px-6 sm:py-3 hover:bg-[hsl(119_99%_52%)] hover: transition-all cursor-pointer"
           >
             <span>Let's Talk</span>
             <ArrowUpRight className="w-4 h-4 stroke-[2.5]" />
@@ -143,7 +143,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
 
       {/* Mobile Navigation Drawer Overlay */}
       {mobileMenuOpen && (
-        <div className="md:hidden fixed inset-x-4 top-20 bg-[hsl(0_0%_12%/0.96)] backdrop-blur-2xl border border-[hsl(0_0%_22%)] rounded-3xl p-6 shadow-2xl z-50 animate-in fade-in slide-in-from-top-4 duration-200">
+        <div className="md:hidden fixed inset-x-4 top-20 bg-[hsl(0_0%_12%/0.96)] backdrop-blur-2xl border border-[hsl(0_0%_22%)] rounded-2xl p-6 shadow-2xl z-50 animate-in fade-in slide-in-from-top-4 duration-200">
           <div className="flex flex-col gap-2">
             {navLinks.map((link) => (
               <a
@@ -167,7 +167,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenContact }) => {
 
               <button
                 onClick={handleCtaClick}
-                className="w-full flex items-center justify-center gap-2 bg-[hsl(119_99%_46%)] text-[hsl(0_0%_4%)] font-semibold text-sm py-3.5 rounded-full hover:bg-[hsl(119_99%_52%)] glow-green-sm transition-all cursor-pointer"
+                className="w-full flex items-center justify-center gap-2 bg-[hsl(119_99%_46%)] text-[hsl(0_0%_4%)] font-semibold text-sm py-3.5 rounded-full hover:bg-[hsl(119_99%_52%)] transition-all cursor-pointer"
               >
                 <span>Let's Talk</span>
                 <ArrowUpRight className="w-4 h-4 stroke-[2.5]" />

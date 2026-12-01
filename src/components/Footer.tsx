@@ -35,13 +35,13 @@ export const Footer: React.FC<FooterProps> = ({
           {/* Brand info */}
           <div className="lg:col-span-4">
             <div className="flex items-center gap-3 mb-6">
-              <span className="font-extrabold text-2xl tracking-tighter uppercase select-none">
+              <span className="font-semibold text-2xl tracking-tighter uppercase select-none">
                 Cod<span className="text-[hsl(119_99%_46%)]">WebX</span>
               </span>
             </div>
 
             <p className="text-[hsl(0_0%_65%)] text-sm font-light max-w-sm leading-relaxed mb-6">
-              Website development, application development, and custom software engineering, plus our proprietary CodWebX POS platform.
+              Website development, application development and custom software development from Ahmedabad.
             </p>
 
             <div className="text-xs text-[hsl(0_0%_55%)] font-mono space-y-1">
@@ -52,14 +52,14 @@ export const Footer: React.FC<FooterProps> = ({
 
           {/* Navigation */}
           <div className="lg:col-span-2">
-            <h4 className="text-xs font-mono uppercase tracking-widest text-[hsl(119_99%_46%)] mb-6">
+            <h4 className="text-sm font-semibold text-white mb-5">
               Navigation
             </h4>
             <ul className="space-y-3 text-sm">
               {[
                 { label: 'Services', href: '#services' },
                 { label: 'Selected Work', href: '#work' },
-                { label: 'CodWebX POS', href: '#pos' },
+                { label: 'Live Demos', href: '#demos' },
                 { label: 'Delivery Process', href: '#process' },
                 { label: 'About Us', href: '#about' },
                 { label: 'Contact', href: '#contact' },
@@ -78,7 +78,7 @@ export const Footer: React.FC<FooterProps> = ({
 
           {/* Core Offerings */}
           <div className="lg:col-span-3">
-            <h4 className="text-xs font-mono uppercase tracking-widest text-[hsl(119_99%_46%)] mb-6">
+            <h4 className="text-sm font-semibold text-white mb-5">
               What We Build
             </h4>
             <ul className="space-y-3 text-sm">
@@ -86,8 +86,7 @@ export const Footer: React.FC<FooterProps> = ({
                 'Website Development',
                 'Application Development',
                 'Custom Software Development',
-                'CodWebX POS',
-                'Restaurant & Cafe Tech',
+                'Billing & Inventory Software',
               ].map((service) => (
                 <li key={service}>
                   <button
@@ -103,7 +102,7 @@ export const Footer: React.FC<FooterProps> = ({
 
           {/* Direct Connect */}
           <div className="lg:col-span-3">
-            <h4 className="text-xs font-mono uppercase tracking-widest text-[hsl(119_99%_46%)] mb-6">
+            <h4 className="text-sm font-semibold text-white mb-5">
               Direct Contact
             </h4>
             <ul className="space-y-3.5 text-sm">
@@ -146,6 +145,8 @@ export const Footer: React.FC<FooterProps> = ({
           <p>© {currentYear} CodWebX. All rights reserved.</p>
 
           <div className="flex items-center gap-6">
+            <a href="/case-studies/" className="hover:text-white transition-colors cursor-pointer">Case Studies</a>
+            <a href="/blog/" className="hover:text-white transition-colors cursor-pointer">Blog</a>
             <a href="/privacy-policy/" className="hover:text-white transition-colors cursor-pointer">Privacy Policy</a>
             <a href="/terms/" className="hover:text-white transition-colors cursor-pointer">Terms of Service</a>
           </div>
